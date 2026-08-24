@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Danil's personal website: hobbies, photos, and plans." />
+    <title>Danil | My Personal Website</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%2314202c'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='18' fill='white' font-family='serif'%3ED%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-glow page-glow--left" aria-hidden="true"></div>
+    <div class="page-glow page-glow--right" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="Danil's home page">
+        <span class="brand-mark">D</span>
+        <span>Danil</span>
+      </a>
+      <button class="menu-button" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+        <span class="sr-only">Open menu</span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#personality">Personality</a>
+        <a href="#holiday">Switzerland</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#future">Future</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> My website / 2026</p>
+          <h1 id="hero-title">Hi, I’m <em>Danil.</em></h1>
+          <p class="hero-text">I am 18 years old. I study at IITU. I like sport, mountains, and good people.</p>
+          <div class="hero-actions">
+            <a class="button button--primary" href="#about">About me <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#gallery">My photos <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="hero-portrait">
+          <img src="assets/danil-city.jpg" alt="Danil standing above Almaty at night" />
+          <div class="portrait-caption">
+            <span class="status-dot" aria-hidden="true"></span>
+            I live in Almaty, Kazakhstan
+          </div>
+        </div>
+        <div class="hero-stats" aria-label="Danil's quick facts">
+          <div><strong>18</strong><span>years old</span></div>
+          <div><strong>IITU</strong><span>my university</span></div>
+          <div><strong>21.1</strong><span>km run</span></div>
+        </div>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="section-label"><span>01</span> About me</div>
+        <div class="section-content about-grid">
+          <div>
+          <h2 id="about-title">I like an active life.</h2>
+          <p class="lead">My name is Danil. I am 18 years old. I am a student at IITU.</p>
+          </div>
+          <div class="about-details">
+            <p>I like skiing, sport, and mountains. Sport gives me energy. The mountains help me relax. I also like talking with my friends.</p>
+            <dl>
+              <div><dt>Study</dt><dd>IITU</dd></div>
+              <div><dt>Hobbies</dt><dd>Skiing, sport, mountains</dd></div>
+              <div><dt>City</dt><dd>Almaty, Kazakhstan</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="section personality" id="personality" aria-labelledby="personality-title">
+        <div class="section-label"><span>02</span> My personality</div>
+        <div class="section-content personality-layout">
+          <div class="personality-copy">
+            <h2 id="personality-title">Kind, friendly,<br />and strong.</h2>
+            <p>I am friendly and polite. I like meeting new people. I can work well with other people. I try to help my friends.</p>
+            <p>I am a person with goals. When I have a goal, I work hard. I do not stop when things are hard. Sport is important to me.</p>
+          </div>
+          <ul class="trait-list" aria-label="Danil's character traits">
+            <li><span>01</span><strong>Friendly</strong><small>I like meeting new people.</small></li>
+            <li><span>02</span><strong>Kind</strong><small>I like helping other people.</small></li>
+            <li><span>03</span><strong>Polite</strong><small>I speak to people with respect.</small></li>
+            <li><span>04</span><strong>Strong</strong><small>I do not stop when things are hard.</small></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section holiday" id="holiday" aria-labelledby="holiday-title">
+        <div class="section-label section-label--light"><span>03</span> Favourite holiday</div>
+        <div class="swiss-visual" aria-hidden="true">
+          <div class="sun"></div><div class="mountain mountain--back"></div><div class="mountain mountain--front"></div>
+        </div>
+        <div class="holiday-content">
+          <p class="eyebrow eyebrow--light">My trip to Switzerland</p>
+          <h2 id="holiday-title">Big mountains,<br />a great trip.</h2>
+          <div class="holiday-story">
+            <p>My favourite trip was to Switzerland. I stayed near Interlaken. There were high mountains, blue lakes, and small towns. Every morning, I could see snow on the mountains.</p>
+            <p>One day, I took a train to the mountains. I walked and looked at the beautiful view. The air was fresh and the place was quiet. I was very happy there. This trip made me want to travel more.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+        <div class="section-label"><span>04</span> Photo gallery</div>
+        <div class="section-content gallery-heading">
+          <h2 id="gallery-title">My photos and<br />good memories.</h2>
+          <p>Click on a photo to see it.</p>
+        </div>
+        <div class="gallery-grid">
+          <button class="gallery-card gallery-card--large" data-image="assets/gym.jpg" data-alt="Danil and a friend at the gym" data-caption="Gym day with my friend. We like sport.">
+            <img src="assets/gym.jpg" alt="Danil and a friend training at the gym" />
+            <span class="gallery-overlay"><strong>Sport</strong><small>Gym day</small><i aria-hidden="true">↗</i></span>
+          </button>
+          <button class="gallery-card" data-image="assets/medal.jpg" data-alt="Almaty Half Marathon medal and race number" data-caption="I ran 21.1 km at the Almaty Half Marathon.">
+            <img src="assets/medal.jpg" alt="Almaty Half Marathon medal and race number" />
+            <span class="gallery-overlay"><strong>Sport</strong><small>Half marathon</small><i aria-hidden="true">↗</i></span>
+          </button>
+          <button class="gallery-card" data-image="assets/friends.jpg" data-alt="Danil with friends at an event" data-caption="A happy day with my friends.">
+            <img src="assets/friends.jpg" alt="Danil with friends at an event" />
+            <span class="gallery-overlay"><strong>Friends</strong><small>Good time together</small><i aria-hidden="true">↗</i></span>
+          </button>
+          <button class="gallery-card gallery-card--wide" data-image="assets/cats.jpg" data-alt="Two cats at home" data-caption="My cats at home. They are very cute.">
+            <img src="assets/cats.jpg" alt="Two cats resting together at home" />
+            <span class="gallery-overlay"><strong>Home</strong><small>My cats</small><i aria-hidden="true">↗</i></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="section future" id="future" aria-labelledby="future-title">
+        <div class="section-label"><span>05</span> Future plans</div>
+        <div class="section-content future-layout">
+          <div>
+            <p class="eyebrow">My future</p>
+            <h2 id="future-title">My plans for<br />the future.</h2>
+          </div>
+          <div class="future-copy">
+            <p>My main goal is to make a good life for myself and my family. I want to learn more and become good at my future job.</p>
+            <p>I also want to be healthy and travel to new places. I want to help my family and have a good, safe life. For me, success means working hard and being happy.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section ai-reflection" id="ai" aria-labelledby="ai-title">
+        <div class="section-label"><span>06</span> How AI helped me</div>
+        <div class="section-content ai-grid">
+          <div>
+          <h2 id="ai-title">AI helped me make my website.</h2>
+          <p>I used ChatGPT to make this website.</p>
+          </div>
+          <ol class="reflection-list">
+            <li><span>01</span><div><strong>Which AI tool did I use?</strong><p>I used ChatGPT.</p></div></li>
+            <li><span>02</span><div><strong>How did it help me?</strong><p>It helped me write the text and make the website.</p></div></li>
+            <li><span>03</span><div><strong>What did I change?</strong><p>I checked my grammar and made my English better.</p></div></li>
+            <li><span>04</span><div><strong>Good and bad points</strong><p>AI gives ideas and saves time. But I need to check the text myself.</p></div></li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="#top"><span class="brand-mark">D</span><span>Danil</span></a>
+      <p>Made by Danil with help from AI.</p>
+      <a class="back-top" href="#top">Back to top ↑</a>
+    </footer>
+
+    <dialog class="lightbox" aria-label="Photo viewer">
+      <button class="lightbox-close" aria-label="Close photo viewer">×</button>
+      <figure><img src="" alt="" /><figcaption></figcaption></figure>
+    </dialog>
+    <script src="script.js"></script>
+  </body>
+</html>
